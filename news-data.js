@@ -2,6 +2,12 @@
 // Keep entries newest first. Dates may use YYYY, YYYY-MM, or YYYY-MM-DD.
 window.siteNews = [
   {
+    id: "news-jsa-2026",
+    date: "2026-12",
+    label: "Dec 2026",
+    html: "<p>Our paper <a href=\"publications.html#jsa-2026\">A Principled Compilation Framework for Translating AADL-Light Software Architectures to Rust</a> has been accepted by <strong>Journal of Systems Architecture</strong>.</p>"
+  },
+  {
     id: "news-oopsla-2026",
     date: "2026-10",
     label: "Oct 2026",

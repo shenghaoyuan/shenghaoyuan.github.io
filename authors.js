@@ -9,6 +9,10 @@
     "Yazhou Tang": "https://www.tangda.me/",
     "Tianci Cao": "https://ziyefbk.github.io/",
     // These personal profiles are linked from https://trust2proj.github.io/.
+    "Jian Cheng": "https://github.com/chengjian646",
+    "Zhibin Yang": "https://faculty.nuaa.edu.cn/yangzhibin/zh_CN/index.htm",
+    "Yuxuan Hou": "https://github.com/Hou-Yuxuan",
+    "Hao Liu": "https://github.com/Liuhao0917",
     "Jun Liu": "https://github.com/LiuJun5817",
     "Jiayi Lu": "https://lujiayi1008.github.io/",
     "Zhuoruo Zhang": "https://dblp.org/pid/329/4775.html",

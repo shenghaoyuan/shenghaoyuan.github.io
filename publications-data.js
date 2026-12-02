@@ -5,12 +5,56 @@ window.sitePublications = {
   legendHtml: "* Corresponding author · <sup>+</sup> Equal contributions",
   papers: [
     {
+      id: "jsa-2026",
+      year: 2026,
+      featured: null,
+      badge: "JSA",
+      title: "A Principled Compilation Framework for Translating AADL-Light Software Architectures to Rust",
+      titleHref: "https://github.com/OpenSourceVerif/AADL2Rust/tree/paper-final",
+      authorsHtml: "Jian Cheng, Zhibin Yang, <strong>Shenghao Yuan*</strong>, Yuxuan Hou, Hao Liu, Jean-Pierre Talpin",
+      venueHtml: "Journal of Systems Architecture, accepted in 2026, to appear.<span class=\"paper-classification\">(CCF-B journal)</span>",
+      thumbnail: {
+        src: "img/publications/jsa-2026.png",
+        alt: "Title and abstract page of A Principled Compilation Framework for Translating AADL-Light Software Architectures to Rust",
+        width: 320,
+        height: 427,
+        href: "publications/2026-JSA.pdf",
+        ariaLabel: "Read PDF: A Principled Compilation Framework for Translating AADL-Light Software Architectures to Rust"
+      },
+      links: [
+        {
+          label: "Code",
+          href: "https://github.com/OpenSourceVerif/AADL2Rust/tree/paper-final",
+          ariaLabel: "Code: A Principled Compilation Framework for Translating AADL-Light Software Architectures to Rust",
+          className: "button-link paper-code"
+        }
+      ],
+      details: [
+        {
+          id: "jsa-2026-abstract",
+          label: "Abstract",
+          html: "<p>Safety-Critical Systems are prevalent in domains like aerospace and automotive electronics. In these systems, functional failures can lead to severe consequences. In model-based development, the SAE standard AADL has emerged as a prominent language for specifying system architectures. At the same time, Rust offers strong guarantees for memory safety and concurrency. This paper introduces AADL2Rust, a principled and modular compilation framework. AADL2Rust translates a core subset of AADL models, termed AADL-light, into executable Rust implementations. We define translation rules for key AADL constructs, the Data Model Annex, and Behavioral Annex state machines. We then implement these rules in a Rust-based code generator targeting POSIX-based execution environments. To evaluate AADL2Rust, we use a representative automotive case study, a suite of benchmark AADL models, and code coverage measurements. Our evaluation shows that the generated Rust code compiles and runs on RT-Linux. It also confirms that the benchmark suite thoroughly exercises the compiler's core translation logic.</p>"
+        },
+        {
+          id: "jsa-2026-bibtex",
+          label: "BibTeX",
+          html: `<pre><code>@article{cheng-aadl2rust-2026,
+  title = {A Principled Compilation Framework for Translating {AADL-Light} Software Architectures to {Rust}},
+  author = {Cheng, Jian and Yang, Zhibin and Yuan, Shenghao and Hou, Yuxuan and Liu, Hao and Talpin, Jean-Pierre},
+  journal = {Journal of Systems Architecture},
+  year = {2026},
+  note = {Accepted in 2026; to appear}
+}</code></pre>`
+        }
+      ]
+    },
+    {
       id: "ebpf-2026",
       year: 2026,
       featured: null,
       badge: "eBPF",
       title: "Formal Specification of Linux eBPF Instruction Set Architecture in Sail",
-      titleHref: "publications/eBPF2026.pdf",
+      titleHref: "publications/2026-eBPF.pdf",
       authorsHtml: "Yazhou Tang, <strong>Shenghao Yuan*</strong>, Jean-Pierre Talpin, Mingshuai Chen*",
       venueHtml: "4th Workshop on eBPF and Kernel Extensions, 2026 <span class=\"paper-classification\">(CCF-None)</span>",
       thumbnail: {
@@ -18,13 +62,13 @@ window.sitePublications = {
         alt: "First page of Formal Specification of Linux eBPF Instruction Set Architecture in Sail",
         width: 320,
         height: 415,
-        href: "publications/eBPF2026.pdf",
+        href: "publications/2026-eBPF.pdf",
         ariaLabel: "Read PDF: Formal Specification of Linux eBPF Instruction Set Architecture in Sail"
       },
       links: [
         {
           label: "PDF",
-          href: "publications/eBPF2026.pdf",
+          href: "publications/2026-eBPF.pdf",
           ariaLabel: "PDF: Formal Specification of Linux eBPF Instruction Set Architecture in Sail",
           className: "button-link"
         },
@@ -74,7 +118,7 @@ series = {eBPF'26}
       featured: 1,
       badge: "OOPSLA",
       title: "Formalizing the Linux eBPF Core ISA: A Mechanized Operational Semantics and Its Real-World Applications",
-      titleHref: "publications/OOPSLA2026.pdf",
+      titleHref: "publications/2026-OOPSLA.pdf",
       authorsHtml: "<strong>Shenghao Yuan</strong><sup>+</sup>, Yazhou Tang<sup>+</sup>, Tianci Cao, Frédéric Besson, Jean-Pierre Talpin, Mingshuai Chen*",
       venueHtml: "ACM SIGPLAN International Conference on Object-Oriented Programming Systems, Languages, and Applications, 2026 <span class=\"paper-classification\">(CCF-A conf)</span>",
       thumbnail: {
@@ -82,13 +126,13 @@ series = {eBPF'26}
         alt: "First page of Formalizing the Linux eBPF Core ISA: A Mechanized Operational Semantics and Its Real-World Applications",
         width: 320,
         height: 475,
-        href: "publications/OOPSLA2026.pdf",
+        href: "publications/2026-OOPSLA.pdf",
         ariaLabel: "Read PDF: Formalizing the Linux eBPF Core ISA: A Mechanized Operational Semantics and Its Real-World Applications"
       },
       links: [
         {
           label: "PDF",
-          href: "publications/OOPSLA2026.pdf",
+          href: "publications/2026-OOPSLA.pdf",
           ariaLabel: "PDF: Formalizing the Linux eBPF Core ISA",
           className: "button-link"
         },
@@ -133,7 +177,7 @@ numpages = {29}
       featured: null,
       badge: "BCRA",
       title: "A RISC-V JIT Backend for Solana eBPF: Enabling Multi-Architecture Deployment of Blockchain Virtual Machines",
-      titleHref: "publications/BCRA2026.pdf",
+      titleHref: "publications/2026-BCRA.pdf",
       authorsHtml: "Jun Liu, Jiayi Lu, <strong>Shenghao Yuan*</strong>, David Sanan, Yongwang Zhao*",
       venueHtml: "Journal of Blockchain: Research and Applications, 2026 <span class=\"paper-classification\">(CCF-B journal)</span>",
       thumbnail: {
@@ -141,13 +185,13 @@ numpages = {29}
         alt: "First page of A RISC-V JIT Backend for Solana eBPF: Enabling Multi-Architecture Deployment of Blockchain Virtual Machines",
         width: 320,
         height: 415,
-        href: "publications/BCRA2026.pdf",
+        href: "publications/2026-BCRA.pdf",
         ariaLabel: "Read PDF: A RISC-V JIT Backend for Solana eBPF: Enabling Multi-Architecture Deployment of Blockchain Virtual Machines"
       },
       links: [
         {
           label: "PDF",
-          href: "publications/BCRA2026.pdf",
+          href: "publications/2026-BCRA.pdf",
           ariaLabel: "PDF: A RISC-V JIT Backend for Solana eBPF",
           className: "button-link"
         },
@@ -190,13 +234,13 @@ numpages = {29}
         alt: "First page of A complete formal semantics of eBPF instruction set architecture for Solana",
         width: 320,
         height: 415,
-        href: "publications/OOPSLA25.pdf",
+        href: "publications/2025-OOPSLA.pdf",
         ariaLabel: "Read PDF: A complete formal semantics of eBPF instruction set architecture for Solana"
       },
       links: [
         {
           label: "PDF",
-          href: "publications/OOPSLA25.pdf",
+          href: "publications/2025-OOPSLA.pdf",
           ariaLabel: "PDF: A complete formal semantics of eBPF instruction set architecture for Solana",
           className: "button-link"
         },
@@ -255,13 +299,13 @@ numpages = {27}
         alt: "First page of Formalizing x86-64 ISA in Isabelle/HOL: A Binary Semantics for eBPF JIT Correctness",
         width: 320,
         height: 415,
-        href: "publications/SETTA24.pdf",
+        href: "publications/2024-SETTA.pdf",
         ariaLabel: "Read PDF: Formalizing x86-64 ISA in Isabelle/HOL: A Binary Semantics for eBPF JIT Correctness"
       },
       links: [
         {
           label: "PDF",
-          href: "publications/SETTA24.pdf",
+          href: "publications/2024-SETTA.pdf",
           ariaLabel: "PDF: Formalizing x86-64 ISA in Isabelle/HOL",
           className: "button-link"
         },
@@ -322,13 +366,13 @@ numpages = {20}
         alt: "First page of End-to-end Mechanized Proof of a JIT-accelerated eBPF Virtual Machine for IoT",
         width: 320,
         height: 415,
-        href: "publications/CAV2024.pdf",
+        href: "publications/2024-CAV.pdf",
         ariaLabel: "Read PDF: End-to-end Mechanized Proof of a JIT-accelerated eBPF Virtual Machine for IoT"
       },
       links: [
         {
           label: "PDF",
-          href: "publications/CAV2024.pdf",
+          href: "publications/2024-CAV.pdf",
           ariaLabel: "PDF: End-to-end Mechanized Proof of a JIT-accelerated eBPF Virtual Machine for IoT",
           className: "button-link"
         },
@@ -389,13 +433,13 @@ numpages = {23}
         alt: "First page of Making an eBPF Virtual Machine Faster on Microcontrollers: Verified Optimization and Proof Simplification",
         width: 320,
         height: 415,
-        href: "publications/SETTA23_draft.pdf",
+        href: "publications/2023-SETTA_draft.pdf",
         ariaLabel: "Read PDF: Making an eBPF Virtual Machine Faster on Microcontrollers: Verified Optimization and Proof Simplification"
       },
       links: [
         {
           label: "PDF",
-          href: "publications/SETTA23_draft.pdf",
+          href: "publications/2023-SETTA_draft.pdf",
           ariaLabel: "PDF: Making an eBPF Virtual Machine Faster on Microcontrollers",
           className: "button-link"
         },
@@ -456,13 +500,13 @@ numpages = {17}
         alt: "First page of End-to-end Mechanised Proof of an eBPF Virtual Machine for Microcontrollers",
         width: 320,
         height: 415,
-        href: "publications/CAV2022.pdf",
+        href: "publications/2022-CAV.pdf",
         ariaLabel: "Read PDF: End-to-end Mechanised Proof of an eBPF Virtual Machine for Microcontrollers"
       },
       links: [
         {
           label: "PDF",
-          href: "publications/CAV2022.pdf",
+          href: "publications/2022-CAV.pdf",
           ariaLabel: "PDF: End-to-end Mechanised Proof of an eBPF Virtual Machine for Microcontrollers",
           className: "button-link"
         },
